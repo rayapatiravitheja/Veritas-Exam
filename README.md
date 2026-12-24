@@ -34,8 +34,8 @@ Timed online examination and browser-proctoring platform built with React 19, Ty
 1. **Clone and install dependencies:**
 
    ```bash
-   git clone <your-repo-url>
-   cd veritas-exam
+   git clone https://github.com/rayapatiravitheja/Veritas-Exam.git
+   cd Veritas-Exam
    npm install
    npm --prefix frontend install
    ```
@@ -85,16 +85,15 @@ Timed online examination and browser-proctoring platform built with React 19, Ty
 
 ### Admin Dashboard
 
-![Admin Dashboard](docs/screenshots/admin-dashboard.png)
-![Admin Dashboard][def]
+<img width="1920" height="912" alt="admin-dashboard" src="https://github.com/user-attachments/assets/582b7808-0c18-49c7-ac85-864173e0eb4a" />
 
 ### Teacher Dashboard
 
-![Teacher Dashboard](docs/screenshots/teacher-dashboard.png)
+<img width="1920" height="912" alt="teacher-dashboard" src="https://github.com/user-attachments/assets/8b278c13-c51f-437d-a666-27084f2c526a" />
 
 ### Student Dashboard
 
-![Student Dashboard](docs/screenshots/student-dashboard.png)
+<img width="1920" height="912" alt="student-dashboard" src="https://github.com/user-attachments/assets/49b7515c-b10f-44d5-9edc-ccf715921124" />
 
 ---
 
@@ -111,7 +110,7 @@ Timed online examination and browser-proctoring platform built with React 19, Ty
 ## Future Improvements, Author, and License
 
 - **Future Improvements:** Route-level code splitting (`React.lazy`), Realtime `attempts` notifications, and automated CI checks on Supabase migrations.
-- **Author:** Ravi Theja (`rayapatiravitheja@gmail.com`)
-- **License:** MIT (or your preferred license).
+- **Author:** Rayapati Ravi Theja (`rayapatiravitheja@gmail.com`)
+- **License:** MIT
 
 [def]: admin-dashboard.png
