@@ -1,0 +1,23 @@
+{
+  "name": "veritas-exam",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node --input-type=module -e \"import { existsSync } from 'node:fs'; import { execSync } from 'node:child_process'; if (!existsSync('frontend/node_modules/.bin/vite')) execSync('npm --prefix frontend install --no-audit --no-fund', { stdio: 'inherit' });\"",
+    "predev": "node --input-type=module -e \"import { existsSync } from 'node:fs'; import { execSync } from 'node:child_process'; if (!existsSync('frontend/node_modules/.bin/vite')) execSync('npm --prefix frontend install --no-audit --no-fund', { stdio: 'inherit' });\"",
+    "dev": "npm --prefix frontend run dev",
+    "prebuild": "node --input-type=module -e \"import { existsSync } from 'node:fs'; import { execSync } from 'node:child_process'; if (!existsSync('frontend/node_modules/.bin/vite')) execSync('npm --prefix frontend install --no-audit --no-fund', { stdio: 'inherit' });\"",
+    "build": "npm --prefix frontend run build",
+    "build:functions": "npm --prefix backend/functions run build",
+    "prelint": "node --input-type=module -e \"import { existsSync } from 'node:fs'; import { execSync } from 'node:child_process'; if (!existsSync('frontend/node_modules/.bin/tsc')) execSync('npm --prefix frontend install --no-audit --no-fund', { stdio: 'inherit' });\"",
+    "lint": "npm --prefix frontend run lint && npm --prefix backend/functions run lint",
+    "test": "npm --prefix frontend test && npm --prefix backend/functions test",
+    "test:rules": "firebase emulators:exec --only firestore,storage \"npx tsx --test backend/tests/rules/*.test.ts\"",
+    "test:e2e": "firebase emulators:exec \"npx --prefix frontend playwright test -c e2e/playwright.config.ts\""
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^4.0.1",
+    "tsx": "^4.19.3"
+  }
+}

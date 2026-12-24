@@ -1,0 +1,6 @@
+{
+  "name": "Veritas Exam",
+  "description": "Online examination and proctoring platform with role-based workspaces for administrators, teachers, and students.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
